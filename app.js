@@ -16,6 +16,9 @@ const toDoList = {
             task.title = title;
             task.priority = priority;
         }
+    },
+    sortTask: function() {
+       this.tasks.sort((a, b) => a.priority - b.priority)
     }
 
 };
@@ -24,7 +27,7 @@ toDoList.pushTask('Fist task', 5);
 toDoList.pushTask('Second task', 3);
 toDoList.pushTask('Three task', 2);
 toDoList.pushTask('Four task', 4);
-//console.log(toDoList.tasks);
 toDoList.deleteTask(2);
 toDoList.updateTask(1, 'update', 0);
+toDoList.sortTask();
 console.log(toDoList.tasks);
