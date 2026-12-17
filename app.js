@@ -1,11 +1,13 @@
 const toDoList = {
    tasks: [],
-   pushTask: function(title, priority, id) {
+   pushTask: function(title, priority) {
+        let id = this.tasks.length + 1 
         this.tasks.push({title, priority, id});
     }
 };
 
-toDoList.pushTask('Fist task', 5, 1);
+toDoList.pushTask('Fist task', 5);
+toDoList.pushTask('Second task', 4);
+toDoList.pushTask('There task', 4);
 console.log(toDoList.tasks);
-toDoList.pushTask('Second task', 4, 2);
-console.log(toDoList.tasks);
+
