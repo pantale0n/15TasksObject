@@ -1,7 +1,9 @@
 const toDoList = {
     tasks: [],
+    count: 0,
     pushTask: function(title, priority) {
-        let id = this.tasks.length + 1 
+        this.count += 1;
+        let id = this.count;
         this.tasks.push({title, priority, id});
     },
     deleteTask: function(id) {
@@ -28,6 +30,8 @@ toDoList.pushTask('Second task', 3);
 toDoList.pushTask('Three task', 2);
 toDoList.pushTask('Four task', 4);
 toDoList.deleteTask(2);
+toDoList.pushTask('Five task', 8);
+toDoList.pushTask('Sex task', 7);
 toDoList.updateTask(1, 'update', 0);
 toDoList.sortTask();
 console.log(toDoList.tasks);
