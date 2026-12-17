@@ -5,11 +5,11 @@ const toDoList = {
         this.tasks.push({title, priority, id});
     },
     updateTask: function(id, title, priority) {
-        const idFind = toDoList.tasks.find(tasks => tasks.id === id);
-        console.log(idFind);
-        idFind.title = title;
-        idFind.priority = priority;
-        console.log(idFind);
+        const task = toDoList.tasks.find(tasks => tasks.id === id);
+        if (task) {
+            task.title = title;
+            task.priority = priority;
+        }
     }
 
 };
@@ -18,5 +18,5 @@ toDoList.pushTask('Fist task', 5);
 toDoList.pushTask('Second task', 4);
 toDoList.pushTask('There task', 4);
 //console.log(toDoList.tasks);
-toDoList.updateTask(1, 'Update task', 0);
-//console.log(toDoList.tasks);
+toDoList.updateTask(1, 'update', 0);
+console.log(toDoList.tasks);
