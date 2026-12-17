@@ -1,7 +1,7 @@
 const toDoList = {
-    tasks: [],
-    pushTask: function(title, priority, id) {
-        this.tasks.push(title, priority, id);
+   tasks: [],
+   pushTask: function(title, priority, id) {
+        this.tasks.push({title, priority, id});
     }
 };
 
